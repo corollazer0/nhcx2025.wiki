@@ -131,7 +131,8 @@ src/components/Button/
 ---
 
 ## **Part 3: GitHub Issue Task 목록**
-
+- 각 TASK는 Github Issue의 이름으로 등록한다.
+- Issue에 등록된 Task명을 기반으로 Branch를 feature/[Issue명]으로 생성하고 작업 후 MR한다.
 ### **Phase 1: 프로젝트 환경 설정 및 기반 구축 (Epic: Project-Setup)**
 
 * `SETUP-001-select-figma-project`: PoC에 사용할 오픈소스 Figma 디자인 시스템 선정 및 분석
