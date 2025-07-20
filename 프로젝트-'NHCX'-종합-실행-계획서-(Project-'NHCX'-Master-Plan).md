@@ -140,9 +140,9 @@ src/components/Button/
 * `SETUP-003-configure-linting-rules`: Prettier, ESLint 규칙 확정 및 설정 ✅
 * `SETUP-004-install-testing-tools`: Vitest, Vue Testing Library 설정 
 * `SETUP-005-install-storybook`: Storybook 초기 설정 및 연동 ✅
-* `SETUP-006-integrate-style-dictionary`: Figma Tokens 연동 및 Style Dictionary 빌드 스크립트 작성
-* `SETUP-007-apply-base-css`: CSS Reset 적용 및 생성된 `base.css` 전역 주입
-* `SETUP-008-define-directory-structure`: 컴포넌트 디렉토리 구조 확정 및 README 작성
+* `SETUP-006-integrate-style-dictionary`: Figma Tokens 연동 및 Style Dictionary 빌드 스크립트 작성 ✅
+* `SETUP-007-apply-base-css`: CSS Reset 적용 및 생성된 `base.css` 전역 주입 ✅
+* `SETUP-008-define-directory-structure`: 컴포넌트 디렉토리 구조 확정 및 README 작성 
 
 ### **Phase 2: Core-UI 컴포넌트 개발 (Epic: Component-Development)**
 
