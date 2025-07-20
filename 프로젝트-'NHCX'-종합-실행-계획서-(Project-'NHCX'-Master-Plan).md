@@ -135,11 +135,11 @@ src/components/Button/
 - Issue에 등록된 Task명을 기반으로 Branch를 feature/[Issue명]으로 생성하고 작업 후 MR한다.
 ### **Phase 1: 프로젝트 환경 설정 및 기반 구축 (Epic: Project-Setup)**
 
-* `SETUP-001-select-figma-project`: PoC에 사용할 오픈소스 Figma 디자인 시스템 선정 및 분석
-* `SETUP-002-initialize-vue-project`: Vite 기반 Vue 3 + TypeScript 프로젝트 생성
-* `SETUP-003-configure-linting-rules`: Prettier, ESLint 규칙 확정 및 설정
-* `SETUP-004-install-testing-tools`: Vitest, Vue Testing Library 설정
-* `SETUP-005-install-storybook`: Storybook 초기 설정 및 연동
+* `SETUP-001-select-figma-project`: PoC에 사용할 오픈소스 Figma 디자인 시스템 선정 및 분석 ✅
+* `SETUP-002-initialize-vue-project`: Vite 기반 Vue 3 + TypeScript 프로젝트 생성 ✅
+* `SETUP-003-configure-linting-rules`: Prettier, ESLint 규칙 확정 및 설정 ✅
+* `SETUP-004-install-testing-tools`: Vitest, Vue Testing Library 설정 
+* `SETUP-005-install-storybook`: Storybook 초기 설정 및 연동 ✅
 * `SETUP-006-integrate-style-dictionary`: Figma Tokens 연동 및 Style Dictionary 빌드 스크립트 작성
 * `SETUP-007-apply-base-css`: CSS Reset 적용 및 생성된 `base.css` 전역 주입
 * `SETUP-008-define-directory-structure`: 컴포넌트 디렉토리 구조 확정 및 README 작성
