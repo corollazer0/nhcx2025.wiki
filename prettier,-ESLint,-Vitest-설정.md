@@ -98,4 +98,8 @@ ESLint와 Prettier를 함께 사용하는 이유는 **"관심사의 분리"** �
     ESLint에도 포맷팅 규칙이 있지만, Prettier만큼 강력하거나 일관되지 않을 수 있습니다. 포맷팅은 Prettier에 완전히 맡기고, ESLint에서는 코드 품질 규칙에만 집중하도록 설정(`eslint-config-prettier` 사용)하면 관리가 더 쉬워집니다.
 
 결론적으로, **ESLint로는 코드의 질을 높이고, Prettier로는 코드의 가독성과 일관성을 높이는 것**이 두 도구를 함께 사용하는 가장 큰 이유입니다.
+
+[파일 저장 시 자동 포매터 저장 가이드](https://velog.io/@gangk_99/VS-Code-Prettier-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
+
+
 ## Vitest
